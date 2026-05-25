@@ -1,0 +1,12 @@
+# One repo per line, format: owner/repo. Lines starting with # are ignored.
+KsheerajP/Voice-to-PCR-Assistant-for-EMS
+KsheerajP/AI-Scotland-Yard
+KsheerajP/Toxicity-Detector
+KsheerajP/progresstracker
+KsheerajP/Parkinson-Disease-Detection
+KsheerajP/RL-for-2D-Games
+KsheerajP/Emotion-Detection-and-Music-Selection
+KsheerajP/Image-Editing-Application
+KsheerajP/T-Shirt-Size-Estimation
+KsheerajP/V2V-Communication
+KsheerajP/GPS-Precision

@@ -1,0 +1,153 @@
+{
+  "_comment": "Edit each project's metadata below. Leave fields empty to omit. Date format: 'Sep 2025'. Term: 'Fall 2025'. The `github` link is the PUBLIC README-only showcase. The `github_source` link is the PRIVATE source code repo (placeholder = REPLACE_WITH_PRIVATE_REPO_URL \u2014 left as-is, the loader and bot will skip it). To add more link types later (demo, video, linkedin, paper, slides, blog, docs), just add a new key to `links` \u2014 the bot and UI surface them automatically.",
+  "Voice-to-PCR-Assistant-for-EMS": {
+    "start_date": "Jan 2026",
+    "end_date": "Apr 2026",
+    "term": "Spring 2026",
+    "course_number": "CS6170",
+    "course_title": [
+      "AI Capstone",
+      "AI in Human-Computer Interaction"
+    ],
+    "affiliation": "Northeastern University",
+    "tagline": "Voice-driven EMS documentation, fully on-device",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/Voice-to-PCR-Assistant-for-EMS/README.md",
+      "github_source": "https://github.com/KsheerajP/Voice-to-PCR-Assistant-for-EMS.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "AI-Driven Scotland Yard Game Simulation": {
+    "start_date": "May 2025",
+    "end_date": "Jan 2026",
+    "affiliation": "Personal Project",
+    "tagline": "RL + MCTS agents playing a real board game",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/AI-Scotland-Yard/README.md",
+      "github_source": "https://github.com/KsheerajP/AI-Scotland-Yard.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "Toxicity-Detector": {
+    "start_date": "Sept 2025",
+    "end_date": "Dec 2025",
+    "term": "Fall 2025",
+    "course_number": "CS6120",
+    "course_title": "Natural Language Processing",
+    "affiliation": "Northeastern University",
+    "tagline": "NLP classification of toxic online comments",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/Toxicity-Detector/README.md",
+      "github_source": "https://github.com/KsheerajP/Toxicity-Detector.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "Planory \u2014 Full-Stack Personal Productivity Web App": {
+    "start_date": "Feb 2026",
+    "end_date": "Apr 2026",
+    "affiliation": "Personal project",
+    "tagline": "Planory \u2014 habit + calendar PWA",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/ProgressTracker/README.md",
+      "github_source": "https://github.com/KsheerajP/progresstracker.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "Early Detection of Parkinson\u2019s Disease Using Machine Learning": {
+    "start_date": "Jan 2025",
+    "end_date": "Apr 2025",
+    "term": "Spring 2025",
+    "course_number": "CS6140",
+    "course_title": "Machine Learning",
+    "affiliation": "Northeastern University",
+    "tagline": "Voice-feature based Parkinson's screening",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/Parkinson-Disease-Detection/README.md",
+      "github_source": "https://github.com/KsheerajP/Parkinson-Disease-Detection.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "FOOTSIES: Reinforcement Learning Agent for 2D Fighting Games": {
+    "start_date": "Jan 2024",
+    "end_date": "Apr 2024",
+    "term": "Spring 2024",
+    "course_number": "CS5100",
+    "course_title": "Foundations of Artificial Intelligence",
+    "affiliation": "Northeastern University",
+    "tagline": "DQN agent playing Footsies via screen capture",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/RL-for-2D-Games/README.md",
+      "github_source": "https://github.com/KsheerajP/RL-for-2D-Games.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "AI based Emotion Detection and Music Selection System": {
+    "start_date": "Oct 2022",
+    "end_date": "May 2023",
+    "affiliation": "Visvesvaraya Technological University(UG)",
+    "tagline": "Real-time emotion \u2192 matching music",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/Emotion-Detection-and-Music-Selection/README.md",
+      "github_source": "https://github.com/KsheerajP/Emotion-Detection-and-Music-Selection.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "GRIME: Graphical Image Manipulation and Enhancement Application": {
+    "start_date": "Sept 2024",
+    "end_date": "Dec 2024",
+    "term": "Fall 2024",
+    "course_number": "CS5010",
+    "course_title": "Program Design Paradigm",
+    "affiliation": "Northeastern University",
+    "tagline": "Java image editor, zero external libs",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/Image-Editing-Application/README.md",
+      "github_source": "https://github.com/KsheerajP/Image-Editing-Application.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "T-Shirt Size Estimation Using Monocular Camera": {
+    "start_date": "Sept 2024",
+    "end_date": "Dec 2024",
+    "term": "Fall 2024",
+    "course_number": "CS5330",
+    "course_title": "Pattern Recognition & Computer Vision",
+    "affiliation": "Northeastern University",
+    "tagline": "Body measurements from a single photo",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/T-Shirt-Size-Estimation/README.md",
+      "github_source": "https://github.com/KsheerajP/T-Shirt-Size-Estimation.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "Vehicle to Vehicle Communication using IoT": {
+    "start_date": "Jan 2022",
+    "end_date": "Apr 2022",
+    "affiliation": "Visvesvaraya Technological University(UG)",
+    "tagline": "Arduino-based vehicle-to-vehicle prototype",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/V2V-Communication/README.md",
+      "github_source": "https://github.com/KsheerajP/V2V-Communication.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "Techniques to Improve GPS Precision": {
+    "start_date": "Aug 2022",
+    "end_date": "Oct 2022",
+    "affiliation": "Defence Research and Development Organisation(Internship)",
+    "tagline": "Kalman + ANFIS sub-meter GPS",
+    "links": {
+      "github": "https://github.com/KsheerajP/Projects/blob/main/GPS-Precision/README.md",
+      "github_source": "https://github.com/KsheerajP/GPS-Precision.git"
+    },
+    "access_note": "The public link (`github`) is a README-only showcase. The full source code lives in a private repo (`github_source`) \u2014 DM Ksheeraj on LinkedIn for read access; he'll grant it on request."
+  },
+  "_global": {
+    "_comment": "Optional global fields the bot can reference for any project.",
+    "owner_name": "Ksheeraj Prakash",
+    "owner_linkedin": "https://linkedin.com/in/ksheerajprakash",
+    "owner_github": "https://github.com/KsheerajP",
+    "owner_email": "ksheerooo@gmail.com",
+    "owner_resume": "https://drive.google.com/file/d/REAL_ID/view"
+  }
+}

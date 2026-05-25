@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: rag-portfolio-chatbot-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    region: oregon
+    branch: main
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_PROVIDER
+        value: openai
+      - key: LLM_MODEL
+        value: gpt-3.5-turbo
+      - key: EMBEDDING_MODEL
+        value: text-embedding-3-small
+      - key: TOP_K_RESULTS
+        value: "5"
+      - key: SIMILARITY_THRESHOLD
+        value: "0.7"
+      - key: CHUNK_SIZE
+        value: "500"
+      - key: CHUNK_OVERLAP
+        value: "50"
+      - key: ANONYMIZED_TELEMETRY
+        value: "False"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
